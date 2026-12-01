@@ -56,12 +56,22 @@ export default async function Resume() {
         </a>
         <a
           className="text-link"
-          href={`mailto:${EMAIL_PERSONAL}?subject=Resume%20request`}
+          href="/resume/Hemayet_Hossain_Salesforce_Resume.pdf"
+          download
         >
-          Request my application résumé ↗
+          Download my résumé (PDF) ↓
         </a>
       </div>
-      <p>My application résumé is available by email; its working repository is private.</p>
+      <p>
+        Résumé updated 1 December 2026. For a version tailored to your role,{" "}
+        <a
+          className="text-link"
+          href={`mailto:${EMAIL_PERSONAL}?subject=Resume%20request`}
+        >
+          email me
+        </a>
+        .
+      </p>
       <div className="prose">
         <h2>Salesforce credentials</h2>
         <ul>
