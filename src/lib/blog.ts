@@ -196,6 +196,76 @@ export const posts: Post[] = [
       { label: "About the founder and current practice", url: "https://hemayethossain.com/about" },
     ],
   },
+  {
+    series: "notes-from-the-org",
+    slug: "salesforce-user-lifecycle-sop-for-admins",
+    title: "Salesforce user lifecycle SOP: licence, freeze and offboarding checks",
+    date: "2026-12-16",
+    summary: "Lessons from a self-directed Salesforce user lifecycle SOP: checking licence limits before access, separating freeze from deactivation, and verifying ownership handovers.",
+    body: [
+      "User onboarding and offboarding look simple on a checklist until licence constraints, record ownership, scheduled jobs and hidden references collide. In my self-directed SunRise Solar training scenario, I turned those recurring friction points into a repeatable User Lifecycle SOP.",
+      "Every scenario described here comes from a fictional company inside a real Salesforce training org, not a paid client environment.",
+    ],
+    sections: [
+      {
+        heading: "Why check the licence before assigning permission sets?",
+        paragraphs: [
+          "A permission set cannot grant capabilities excluded by the user's underlying licence, and a spare Platform licence does not automatically replace a Salesforce licence. Checking licence capacity before creating or updating a user avoids partial saves that leave business fields or feature access incomplete.",
+          "In the SOP, access starts from a minimum-access baseline plus permission set groups, with documented exceptions rather than cloning another user's permissions.",
+        ],
+      },
+      {
+        heading: "Why separate freezing a user from deactivating them?",
+        paragraphs: [
+          "Freezing blocks login immediately while keeping the user record and licence intact during an urgent exit or investigation. Deactivating releases the licence, so it belongs after record ownership, queues, public groups, dashboard running users and scheduled automation owners have been checked and transferred.",
+          "Deactivating first does not delete records, but leaving inactive owners on active workflows or reports breaks accountability and routing.",
+        ],
+      },
+      {
+        heading: "How is completion verified?",
+        paragraphs: [
+          "Saving a user record only confirms the form was stored; it does not confirm MFA enrolment, queue membership or negative permissions. Completion requires comparing the live user record against the request and testing access boundaries explicitly.",
+        ],
+      },
+    ],
+    references: [
+      { label: "Salesforce User Lifecycle SOP repository", url: "https://github.com/hossainconsulting/salesforce-user-lifecycle-sop" },
+      { label: "Selected work and simulations", url: "/projects" },
+      { label: "Shared portfolio evidence hub", url: "https://portfolio.hossainconsulting.com/#sunrise" },
+    ],
+  },
+  {
+    series: "field-notes",
+    slug: "five-platform-workflow-demos-for-service-businesses",
+    title: "Five CRM workflow demos for Australian service businesses",
+    date: "2026-12-16",
+    summary: "How we structured five labelled fictional demos across Salesforce, HubSpot, ScalePlus, GoHighLevel and ClickFunnels so trade and service owners can inspect the workflow before choosing software.",
+    body: [
+      "Many small service businesses look at software logos before mapping how an enquiry actually moves from first message to booked job. To make the trade-offs concrete, I published five fictional portfolio demonstrations at portfolio.hossainconsulting.com/demos/.",
+      "Every business in these demos is invented for portfolio demonstration — not a real client, and not a record of live revenue or customer results.",
+    ],
+    sections: [
+      {
+        heading: "What do the five fictional scenarios test?",
+        paragraphs: [
+          "Coppergum Plumbing (Salesforce) models an enquiry object, validation rules for marketing consent and quotes, a Flow and an Apex internal-task reminder without sending any customer messages. Grevillea Movement Clinic (HubSpot) separates marketing contacts from clinical records.",
+          "Spinifex Practice Coaching (ScalePlus / PipeLeads), Stringybark Cooling (GoHighLevel) and Sheoak Ledger (ClickFunnels) show pipeline stages, missed-call text concepts and opt-in page flows with inspectable JSON and markdown specs.",
+        ],
+      },
+      {
+        heading: "Why inspect the workflow before activating automation?",
+        paragraphs: [
+          "Putting stop conditions, consent timestamps and ownership rules on paper first prevents duplicate reminders and unapproved outreach later. A human stays responsible for reviewing quotes, exceptions and opt-outs.",
+          "If you run a trade or service business in New South Wales and want to map one enquiry or follow-up workflow, you can book a free 20-minute introductory call through our services page.",
+        ],
+      },
+    ],
+    references: [
+      { label: "Five fictional platform demos", url: "https://portfolio.hossainconsulting.com/demos/" },
+      { label: "Services and online booking", url: "/services" },
+      { label: "Every enquiry gets a reply", url: "/blog/the-automation-brief/every-enquiry-gets-a-reply" },
+    ],
+  },
 ];
 
 export const siteKey = (agency: boolean): BlogSite =>
