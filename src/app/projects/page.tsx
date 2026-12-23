@@ -1,13 +1,16 @@
+import { notFound } from "next/navigation";
 import { ProjectList, Contact, PortfolioLink } from "@/components/Sections";
-import { pageMetadata } from "@/lib/site";
+import { getSite, pageMetadata } from "@/lib/site";
 export async function generateMetadata() {
+  if ((await getSite()).agency) return {};
   return pageMetadata(
     "/projects",
     "Selected Work | Hemayet Hossain",
     "Self-directed Salesforce and AI portfolio projects, with clear status and links to source evidence.",
   );
 }
-export default function Projects() {
+export default async function Projects() {
+  if ((await getSite()).agency) notFound();
   return (
     <main id="main">
       <section className="wrap section">

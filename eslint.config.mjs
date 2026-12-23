@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Standalone evidence scripts are run by hand, not built with the app.
+    "evidence/**",
   ]),
 ]);
 
