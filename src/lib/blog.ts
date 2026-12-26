@@ -256,7 +256,7 @@ export const posts: Post[] = [
         heading: "Why inspect the workflow before activating automation?",
         paragraphs: [
           "Putting stop conditions, consent timestamps and ownership rules on paper first prevents duplicate reminders and unapproved outreach later. A human stays responsible for reviewing quotes, exceptions and opt-outs.",
-          "If you run a trade or service business in New South Wales and want to map one enquiry or follow-up workflow, you can book a free 20-minute introductory call through our services page.",
+          "If you run a trade or service business in Australia and want to map one enquiry or follow-up workflow, you can book a free 20-minute introductory call through our services page.",
         ],
       },
     ],

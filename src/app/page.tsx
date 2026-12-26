@@ -15,7 +15,7 @@ export async function generateMetadata() {
       ? "Hossain Consulting | Marketing, CRM & Workflow Services"
       : "Hemayet Hossain | Salesforce Administrator Candidate, Sydney",
     s.agency
-      ? "Website, organic marketing, paid advertising, email/SMS and Salesforce-focused CRM/automation packages, with testing status and transparent prices. Hossain Consulting serves clients in New South Wales, Australia only. Explore the work and discuss your workflow with Hemayet Hossain."
+      ? "Website, organic marketing, paid advertising, email/SMS and Salesforce-focused CRM/automation packages, with testing status and transparent prices. We’re based in Sydney and work with clients across Australia. Explore the work and discuss your workflow with Hemayet Hossain."
       : "Four Salesforce certifications, an IT degree and an operations perspective. Explore Hemayet Hossain’s self-directed Salesforce portfolio and career background.",
   );
 }
@@ -29,7 +29,7 @@ export default async function Home() {
         name: "Hossain Consulting",
         url: AGENCY,
         founder: { "@type": "Person", name: "Hemayet Hossain", url: PERSONAL },
-        areaServed: "New South Wales, Australia",
+        areaServed: "Australia",
         email: EMAIL_AGENCY,
       }
     : {
@@ -71,14 +71,13 @@ export default async function Home() {
                 <em>the actual work.</em>
               </h1>
               <p className="hero-copy">
-                Website, marketing, CRM and automation services in preparation for trade and home-service
+                Website, marketing, CRM and automation services for trade and home-service
                 businesses. Built and tested by Hemayet Hossain, one workflow at
-                a time. Hossain Consulting serves clients in New South Wales,
-                Australia only.
+                a time. We’re based in Sydney and work with clients across Australia.
               </p>
               <div className="honest-note">
-                <p>We’re preparing to launch paid services. Payment processing and our service terms are still being finalised, with legal review outstanding. You’re welcome to enquire; we’ll confirm when paid service bookings and payments are available.</p>
-                <p>Free introductory calls remain available. An enquiry or introductory call is not a paid service booking.</p>
+                <p>We’re taking new clients. Start with a free 20-minute call, Monday or Tuesday, 9am to 5pm Sydney time. Paid work starts once scope, price and terms are agreed in writing, and we’ll confirm your start date before any payment.</p>
+                <p>An enquiry or a call doesn’t commit you to anything.</p>
               </div>
               <div className="actions">
                 <a className="button" href={site.bookCall}>
@@ -89,7 +88,7 @@ export default async function Home() {
                 </a>
               </div>
               <p className="fine">
-                A new practice welcoming enquiries about published standard packages; paid availability remains subject to readiness and written terms. Current portfolio
+                A new practice taking on its first clients. Current portfolio
                 work is simulated, with no client engagements to date.
               </p>
             </div>
@@ -130,7 +129,7 @@ export default async function Home() {
                 </h2>
               </div>
               <p>
-                Start with the business problem, then choose the tools. All services remain preparing or testing-required; this is not paid-booking availability.
+                Start with the business problem, then choose the tools. The services page shows what’s in place and what’s still being tested.
               </p>
             </div>
             <div className="cards">
@@ -285,10 +284,7 @@ export default async function Home() {
                   practice.
                 </p>
                 <p>
-                  Hossain Consulting has published its website/marketing, CRM and workflow package information, with untested services clearly marked. Paid services are still preparing.
-                  Payment processing and service terms are still being finalised,
-                  with legal review outstanding. You can enquire with the agency;
-                  paid service bookings and payments will be confirmed when available.
+                  Hossain Consulting has published its website/marketing, CRM and workflow package information, with untested services clearly marked. It’s taking new clients, and paid work starts once scope, price and terms are agreed in writing.
                 </p>
                 <div className="actions">
                   <a className="text-link" href="/about">

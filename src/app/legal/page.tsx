@@ -26,7 +26,7 @@ export default async function Legal() {
       <h2>About this website</h2>
       <p>
         {site.agency
-          ? "Hossain Consulting is a developing CRM and automation practice presented by Hemayet Hossain. The website publishes website/organic marketing, paid advertising, email/SMS, CRM and workflow packages with standard prices, scope limits and explicit testing status. Paid availability remains subject to readiness and final written terms; portfolio work remains simulated."
+          ? "Hossain Consulting is a developing CRM and automation practice presented by Hemayet Hossain. The website publishes website/organic marketing, paid advertising, email/SMS, CRM and workflow packages with standard prices, scope limits and explicit testing status. Paid work starts only once written terms are agreed; portfolio work remains simulated."
           : "This is Hemayet Hossain’s professional portfolio, introducing his qualifications, learning projects and career interests."}
       </p>
       <h2>Website use</h2>
@@ -42,7 +42,7 @@ export default async function Legal() {
       <h2>{site.agency ? "Services, payments and service terms" : "Enquiries and engagements"}</h2>
       {site.agency ? (
         <>
-          <p>We’re preparing to launch paid services. Payment processing and our service terms are still being finalised. You’re welcome to enquire; we’ll confirm when paid service bookings and payments are available.</p>
+          <p>We’re taking new clients, starting with a free introductory call. Paid work starts only once the scope, price and service terms are agreed in writing.</p>
           <p>Legal review of the cooling-off period, charge date and cancellation/refund terms is still outstanding.</p>
           <p>A free introductory call or enquiry does not create a paid service booking or engagement. No purchase or service contract is completed through this website.</p>
           <p>Before accepting paid services, we will provide the finalised service terms in writing, together with the agreed scope, total price including GST, the software subscriptions you will need and the timeline. Payment timing, any cooling-off arrangements and cancellation/refund terms must be settled and provided before you agree to proceed.</p>
@@ -61,7 +61,7 @@ export default async function Legal() {
       ) : (
         <>
           <p>No purchase, subscription or service contract is completed through this website. Booking a call or sending an enquiry does not create an employment or contractor engagement. Any role or contract is subject to a separate written offer or agreement. Hemayet Hossain is an Australian citizen and is open to roles in Australia and, subject to visa and relocation arrangements, overseas.</p>
-          <p>Hossain Consulting is preparing to launch paid services. Payment processing and service terms are still being finalised, with legal review outstanding. See <a href="https://hossainconsulting.com/services">the agency catalogue and testing status</a>. Client-owned accounts, direct vendor billing and disclosed referral relationships apply to agency engagements, not employment enquiries. Contact the agency for an introductory enquiry; paid service availability and finalised written terms will be confirmed before accepting paid services.</p>
+          <p>Hossain Consulting is taking new clients, starting with a free introductory call. Its service terms are still under legal review. See <a href="https://hossainconsulting.com/services">the agency catalogue and testing status</a>. Client-owned accounts, direct vendor billing and disclosed referral relationships apply to agency engagements, not employment enquiries. Contact the agency for an introductory enquiry; paid service availability and finalised written terms will be confirmed before accepting paid services.</p>
         </>
       )}
       <h2>Your legal rights</h2>
