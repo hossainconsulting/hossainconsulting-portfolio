@@ -1,12 +1,15 @@
-import { pageMetadata } from "@/lib/site";
+import { notFound } from "next/navigation";
+import { getSite, pageMetadata } from "@/lib/site";
 export async function generateMetadata() {
+  if ((await getSite()).agency) return {};
   return pageMetadata(
     "/skills",
     "Skills & Certifications | Hemayet Hossain",
     "Salesforce certifications and practical learning areas in administration, automation and CRM.",
   );
 }
-export default function Skills() {
+export default async function Skills() {
+  if ((await getSite()).agency) notFound();
   return (
     <main id="main" className="wrap section">
       <p className="eyebrow">SKILLS & DEVELOPMENT</p>

@@ -1,5 +1,7 @@
+import { notFound } from "next/navigation";
 import { pageMetadata, EMAIL_PERSONAL, getSite } from "@/lib/site";
 export async function generateMetadata() {
+  if ((await getSite()).agency) return {};
   return pageMetadata(
     "/resume",
     "Résumé & Credentials | Hemayet Hossain",
@@ -34,7 +36,8 @@ const hiringSteps = [
 ];
 
 export default async function Resume() {
-  const { bookCall } = await getSite();
+  const { agency, bookCall } = await getSite();
+  if (agency) notFound();
   return (
     <main id="main" className="wrap section">
       <p className="eyebrow">RECRUITMENT</p>

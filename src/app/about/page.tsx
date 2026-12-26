@@ -1,13 +1,16 @@
+import { notFound } from "next/navigation";
 import { Contact } from "@/components/Sections";
-import { AGENCY, pageMetadata } from "@/lib/site";
+import { AGENCY, getSite, pageMetadata } from "@/lib/site";
 export async function generateMetadata() {
+  if ((await getSite()).agency) return {};
   return pageMetadata(
     "/about",
     "About Hemayet Hossain | Salesforce & Operations",
     "IT graduate, Salesforce-certified career changer and founder of a developing consulting practice in Sydney.",
   );
 }
-export default function About() {
+export default async function About() {
+  if ((await getSite()).agency) notFound();
   return (
     <main id="main">
       <section className="wrap section">

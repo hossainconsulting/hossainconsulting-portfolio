@@ -1,5 +1,6 @@
+import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { AGENCY, EMAIL_AGENCY } from "@/lib/site";
+import { AGENCY, EMAIL_AGENCY, getSite } from "@/lib/site";
 
 const title = "Terms and Conditions | Hossain Consulting";
 const description =
@@ -12,7 +13,8 @@ export const metadata: Metadata = {
   openGraph: { title, description, url: AGENCY + "/terms" },
 };
 
-export default function Terms() {
+export default async function Terms() {
+  if (!(await getSite()).agency) notFound();
   return (
     <main id="main" className="wrap section prose">
       <p className="eyebrow">HOSSAIN CONSULTING · TERMS</p>
