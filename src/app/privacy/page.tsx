@@ -173,8 +173,7 @@ export default async function Privacy() {
       <p>
         Review CalendarBug’s
         <a href="https://www.calendarbug.com/privacy"> privacy notice</a>
-        {" "}before using the booking service. Our NSW service area does not mean
-        that information stays in NSW or Australia.
+        {" "}before using the booking service. Working with clients across Australia does not mean that information stays in Australia.
       </p>
       <h2>Prospective agency marketing, CRM and workflow services</h2>
       <p>
